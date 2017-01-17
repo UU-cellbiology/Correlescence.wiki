@@ -1,5 +1,6 @@
 ## 0.0.2
 - fixed bug using 32-bit images;
+- added "autocorrelation" option;
 
 ## 0.0.1
 - first public release;
