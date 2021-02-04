@@ -7,8 +7,10 @@ Getting started:
 * '''[[How to cite plugin?]]'''
 
 For the general cross-correlation theory/explanation, I wrote two blog posts that could be helpful ([http://katpyxa.info/feedbacks/?p=328 one], [http://katpyxa.info/feedbacks/?p=379 two]). 
-   
-Main features:
+<br />
+<br />
+
+'''Main features''':
 * '''[[2D cross-correlation]]'''
 * '''[[2D STICS (space,time)]]'''
 * '''[[1D STICS (space,time)]]'''
