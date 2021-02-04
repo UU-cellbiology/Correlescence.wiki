@@ -12,9 +12,9 @@ Main features:
 * '''[[1D STICS (space,time)]]'''
 
 Under development (so less documented):
-* '''[[Anglelets sector]]'''
-* '''[[Anglelets decompose]]'''
-* '''[[Split kymograph]]'''
-* '''[[Split movie]]'''
-* '''[[Generate artificial kymograph]]'''
-* '''[[Particle number from kymograph]]'''
+* [[Anglelets sector]]
+* [[Anglelets decompose]]
+* [[Split kymograph]]
+* [[Split movie]]
+* [[Generate artificial kymograph]]
+* [[Particle number from kymograph]]
