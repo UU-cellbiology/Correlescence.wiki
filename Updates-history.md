@@ -1,8 +1,9 @@
-## 0.0.4 (soon to come)
-- kymograph splitting similar to this [this published paper](https://sites.google.com/site/kymographanalysis/), but with threshold to minimal speed of movement;
+## 0.0.4 
+- cross-correlation map is cropped to image size;
+- added a possibility to limit maximum shift in X and Y for the drift correction;
+- kymograph splitting similar to this [this published paper](https://sites.google.com/site/kymographanalysis/), but with a threshold to the minimal speed of movement;
 - split movie to "left-to-right", "right-to-left" and static components;
 - random progress bar during correlation calculation is substituted to proper one;
-- cross-correlation map is cropped to image size.
 
 ## 0.0.3
 - added 2D STICS (space, time);
