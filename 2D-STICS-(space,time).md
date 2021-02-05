@@ -11,7 +11,7 @@ So as output this command will provide a 32-bit stack with those average normali
 
 ![2D_STICS dialog](http://katpyxa.info/software/Correlescence/2D_STICS_param.png)
 
-The values of corresponding time delays are shown as image names in the stack.
+The values of corresponding time delays are shown as image names in the stack. The origin of coordinates in the output images is calibrated similarly to [2D cross-correlation](https://github.com/ekatrukha/Correlescence/wiki/2D-cross-correlation#output).
 
 In general, this analysis can be improved by some pre-filtering/cleaning of the stack, like background subtraction or immobile fraction removal. This is not provided in the current plugin, you have to do it yourself in ImageJ/FIJI with macros.
 
