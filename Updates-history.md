@@ -1,3 +1,8 @@
+## 0.0.5
+- added Temporal ICS option;
+- added fast polar Fourier transform option;
+- added FFT tools;
+
 ## 0.0.4 
 - cross-correlation map is cropped to image size;
 - added a possibility to limit maximum shift in X and Y for the drift correction;
