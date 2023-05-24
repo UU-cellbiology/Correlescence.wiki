@@ -14,8 +14,11 @@ For the general cross-correlation theory/explanation, I wrote two blog posts tha
 * '''[[2D cross-correlation]]'''
 * '''[[2D STICS (space,time)]]'''
 * '''[[1D STICS (space,time)]]'''
+* '''[[Temporal ICS]]'''
+* '''[[FRFT]]'''
+* '''[[_FFT tools]]'''
 
-Under development (so less documented):
+Under development (so no documentation yet):
 * [[Anglelets sector]]
 * [[Anglelets decompose]]
 * [[Split kymograph]]
