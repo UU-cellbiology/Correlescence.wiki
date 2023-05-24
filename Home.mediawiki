@@ -16,7 +16,7 @@ For the general cross-correlation theory/explanation, I wrote two blog posts tha
 * '''[[1D STICS (space,time)]]'''
 * '''[[Temporal ICS]]'''
 * '''[[Fast polar Fourier Transform (FRFT)]]'''
-* '''[[_FFT tools]]'''
+* '''[[FFT tools]]'''
 
 Under development (so no documentation yet):
 * [[Anglelets sector]]
