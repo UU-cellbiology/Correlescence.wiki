@@ -16,6 +16,7 @@ It is achieved by decomposing an input image into a sum of “periodic” and �
 So the output of the plugin is basically a stack of two images with these components.  
 In the example illustration below, the top row shows an image (left) and its Fourier power spectrum (right).  
 The bottom row shows only the periodic component of the same image (left) and its corresponding Fourier spectrum (right).   
+Notice that the centered "cross" pattern of the spectrum disappears.   
 
 ![periodic_smooth](https://github.com/UU-cellbiology/Correlescence/assets/779131/61eadf82-a3a8-45e2-86a3-409625669183)
 
