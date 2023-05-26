@@ -13,5 +13,12 @@ _L. Moisan, [Periodic Plus Smooth Image Decomposition](https://doi.org/10.1007/s
 Since it uses the above command, again, it works with images of arbitrary size and dimensions not equal to the power of 2.  
 The basic idea is to modify the input image so its FFT does not produce non-periodic artifacts, like a central "cross".  
 It is achieved by decomposing an input image into a sum of “periodic” and “smooth" components.  
-So the output of the plugin is basically a stack of two images with these components.
+So the output of the plugin is basically a stack of two images with these components.  
+In the example illustration below, the top row shows an image (left) and its Fourier power spectrum (right).  
+The bottom row shows only the periodic component of the same image (left) and its corresponding Fourier spectrum (right).   
+
+![periodic_smooth](https://github.com/UU-cellbiology/Correlescence/assets/779131/61eadf82-a3a8-45e2-86a3-409625669183)
+
+  
+
 
