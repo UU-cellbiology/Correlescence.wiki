@@ -10,4 +10,4 @@ and specify the parameters used.
 
 2) Alternatively, you can use Zenodo DOI for the link to the specific release:
 
-> _Katrukha E. 2023, Correlescence plugin for ImageJ, v0.0.6, Zenodo, doi:10.5281/zenodo.4534715_
+> _Katrukha E. 2023, Correlescence plugin for ImageJ, vX.X.X, Zenodo, doi:10.5281/zenodo.4534715_
