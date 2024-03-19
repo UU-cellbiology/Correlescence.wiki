@@ -4,7 +4,7 @@ Therefore there are two ways to do it, depending on a journal policy:
 
 1) You can cite it by providing a direct link to the code/repository, pointing out the version that you used, like this:
 
-> "_drift correction was performed using Correlescence v.0.0.6 plugin for ImageJ (https://github.com/ekatrukha/Correlescence)._"
+> "_drift correction was performed using Correlescence v.X.X.X plugin for ImageJ (https://github.com/ekatrukha/Correlescence)._"
 
 and specify the parameters used.
 
