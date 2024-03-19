@@ -1,5 +1,12 @@
+## 0.0.7
+- performed mavenization of the project;
+- added cross-correlation value output to Results table when using [[2D cross correlation]];
+
+## 0.0.6
+- to [[Temporal ICS]] added an option to handle the case when maximum was not found;
+
 ## 0.0.5
-- added Temporal ICS option;
+- added [[Temporal ICS]] option;
 - added fast polar Fourier transform option;
 - added FFT tools;
 
@@ -11,7 +18,7 @@
 - random progress bar during correlation calculation is substituted to proper one;
 
 ## 0.0.3
-- added 2D STICS (space, time);
+- added [[2D STICS (space,time)]];
 - added cumulative drift values to Results table + changed column names;
 
 ## 0.0.2
