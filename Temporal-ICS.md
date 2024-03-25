@@ -5,9 +5,10 @@ As an **input**, this command takes an 8-,16-,32- bit image stack with more than
 As an **output**, it generates "TICS stack", i.e. stack containing autocorrelation function (and z/t values becomes time delay).  
 It also can perform some analysis on this stack, see options below. 
 
-![Dialog window](https://github.com/UU-cellbiology/Correlescence/assets/779131/838d9f99-e41d-43b7-a27e-aff96471b231)
+![Dialog window](https://github.com/UU-cellbiology/Correlescence/assets/779131/dcff2af3-c0f0-4b75-8843-4aaca3df2777)  
 
 ## Preprocessing
+
 
 If selected, this option allows subtracting from the original input stack a chosen type of projection. Usually "Average intensity" projection is recommended.
 
@@ -22,7 +23,9 @@ If selected, this option allows subtracting from the original input stack a chos
 **Estimate period/frequency?** option finds the first maximum (peak) of the autocorrelation function, i.e. the maximum with minimum delay. If there is a periodicity in the intensity time trace, the autocorrelation function will have a peak at the time delay value equal to this period. If the duration of the movie/analysis is longer than this period, there would be multiple maxima at larger delay values (two periods, three periods, etc), therefore the first maximum is chosen.  
 If this option is selected, the plugin will output an additional image with pixel values equal to the period (or frequency, defined below) corresponding to this maximum.  
 
-**Tolerance of first CC maximum** specifies the minimum "height" of the autocorrelation first peak (maximum). It is usually in the range of 0.1-0.9 (same as autocorrelation) with a good initial guess being around 0.2. Smaller values of this parameter will lead to picking up less pronounced oscillations (and sometimes more noise). Larger values are going to cut off weak periodicity.   
+**Tolerance of CC maximum** specifies the minimum "height" of the autocorrelation peak (maximum). It is usually in the range of 0.1-0.9 (same as autocorrelation) with a good initial guess being around 0.2. Smaller values of this parameter will lead to picking up less pronounced oscillations (and sometimes more noise). Larger values are going to cut off weak periodicity.   
+
+**Analyze CC maximum** specifies which peak of the autocorrelation is located, either the first, the highest, or all of them. In the last case the plugin outputs a z-stack, where the z-slice position corresponds to the delay in frames. Pixels with values of 1.0 mark the position of detected peaks.  
 
 **Subframe precision?** option will perform sub-frame estimation of period/frequency. The autocorrelation function is defined with a time delay step of one frame, so this is the initial precision of the first maximum estimation. With this option selected, the plugin will analyze nearby autocorrelation values and provide "subframe" peak estimation.
 
