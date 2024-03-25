@@ -1,4 +1,5 @@
 ## 0.0.7
+- for TICS analysis, added an option to find the first or the highest auto-CC peak, all output stack with positions of all;
 - performed mavenization of the project;
 - added cross-correlation value output to Results table when using [[2D cross correlation]];
 
